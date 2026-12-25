@@ -464,3 +464,8 @@ MIT — see [LICENSE](LICENSE).
 
 R7-Office is proprietary software owned by АО «Р7». This project redistributes
 none of it.
+
+
+## BLAZAR catalogue / Каталог BLAZAR
+
+[Project overview in Russian and English / Описание проекта на русском и английском](https://blazarauthor.ru/open-tools/#dsh-r7-office). Licence and installation requirements are documented in this repository.
